@@ -1,10 +1,10 @@
 #include <iostream>
 using namespace std;
 class Stack{// user defined data structure.
-    public:
     int arr[5];
-    int idx = -1;
+    int idx = -1; // points to topmost element
 
+    public:
     void push(int val){
         if(idx==4){
             cout<<"Stack is full"<<endl;
@@ -15,6 +15,7 @@ class Stack{// user defined data structure.
     }
     void pop(){
         if(idx==-1){
+            // if top-index = -1 : we are in underflow condition
             cout<<"Stack is already empty"<<endl;
         }
         idx--;
